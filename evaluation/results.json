@@ -1,0 +1,858 @@
+{
+  "generatedAt": "2026-12-04T18:06:02.595Z",
+  "corpus": "meridian-fixture-v1",
+  "mode": "extractive-demo",
+  "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+  "embeddingRevision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "metrics": {
+    "answerable": 27,
+    "questions": 30,
+    "top5PageHits": 27,
+    "citationHits": 27,
+    "allRequiredPageHits": 27,
+    "multiSourceCoverage": {
+      "hits": 5,
+      "total": 5
+    },
+    "expectedFactsPresent": 27,
+    "abstentionCorrect": 30,
+    "requiredAbstentions": {
+      "hits": 3,
+      "total": 3
+    },
+    "accessLeakageCount": 0,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "Q01",
+      "question": "What does clause 13.3 say?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "contract:1"
+      ],
+      "topFive": [
+        "contract:1"
+      ],
+      "cited": [
+        "contract:1"
+      ],
+      "text": "Clause 13.3\nThe engineer must acknowledge a notice of claim within 7 calendar days.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q02",
+      "question": "What is the retention deduction from an interim payment certificate?",
+      "role": "head",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "contract:2"
+      ],
+      "topFive": [
+        "contract:2",
+        "contract:1",
+        "contract:3",
+        "contract:4",
+        "spec:6"
+      ],
+      "cited": [
+        "contract:2"
+      ],
+      "text": "The retention deduction is 5 percent of each interim payment certificate.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q03",
+      "question": "How long is performance security valid after the defects notification period?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "contract:3"
+      ],
+      "topFive": [
+        "contract:3",
+        "contract:1",
+        "contract:4",
+        "scan:1",
+        "spec:3"
+      ],
+      "cited": [
+        "contract:3"
+      ],
+      "text": "Performance security remains valid for 90 days beyond the defects notification period.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q04",
+      "question": "How much advance notice is required for a traffic closure request?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "contract:4",
+        "circ-05:1"
+      ],
+      "topFive": [
+        "contract:4",
+        "contract:1",
+        "spec:5",
+        "scan:1",
+        "contract:3"
+      ],
+      "cited": [
+        "contract:4",
+        "circ-05:1"
+      ],
+      "text": "Previously: A traffic closure request requires 48 hours of advance notice.\nEffective 2025-06-01: A traffic closure request requires 72 hours of advance notice.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q05",
+      "question": "What is the current minimum DBM density acceptance threshold?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "spec:1",
+        "circ-02:1"
+      ],
+      "topFive": [
+        "spec:1",
+        "quality:1",
+        "spec:5",
+        "spec:2",
+        "spec:4"
+      ],
+      "cited": [
+        "spec:1",
+        "circ-02:1"
+      ],
+      "text": "Previously: The minimum DBM density acceptance threshold is 96 percent of the reference density.\nEffective 2025-07-01: The minimum DBM density acceptance threshold is 98 percent of the reference density.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q06",
+      "question": "What does clause 4.12.3 say?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "spec:1",
+        "circ-02:1"
+      ],
+      "topFive": [
+        "spec:1"
+      ],
+      "cited": [
+        "spec:1",
+        "circ-02:1"
+      ],
+      "text": "Previously: The minimum DBM density acceptance threshold is 96 percent of the reference density.\nEffective 2025-07-01: The minimum DBM density acceptance threshold is 98 percent of the reference density.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q07",
+      "question": "What is the maximum compacted WMM layer thickness per lift?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "spec:2",
+        "circ-04:1"
+      ],
+      "topFive": [
+        "spec:2",
+        "quality:1",
+        "spec:5",
+        "spec:1",
+        "spec:7"
+      ],
+      "cited": [
+        "spec:2",
+        "circ-04:1"
+      ],
+      "text": "Previously: The WMM compacted layer thickness is limited to 200 mm per lift.\nEffective 2025-05-01: The WMM compacted layer thickness is limited to 180 mm per lift.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q08",
+      "question": "How long must concrete drainage channels cure?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "spec:3"
+      ],
+      "topFive": [
+        "spec:3",
+        "scan:1",
+        "contract:1",
+        "mom-a-04:1",
+        "quality:2"
+      ],
+      "cited": [
+        "spec:3"
+      ],
+      "text": "The minimum curing duration for concrete drainage channels is 7 days.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q09",
+      "question": "How far apart are survey benchmark checks along the alignment?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "spec:4"
+      ],
+      "topFive": [
+        "spec:4",
+        "quality:1",
+        "spec:7",
+        "quality:2",
+        "mom-a-04:1"
+      ],
+      "cited": [
+        "spec:4"
+      ],
+      "text": "Survey benchmarks are checked every 500 metres along the alignment.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q10",
+      "question": "What is the minimum road marking retroreflectivity threshold?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "spec:5"
+      ],
+      "topFive": [
+        "spec:5",
+        "spec:1",
+        "mom-a-03:1",
+        "mom-a-04:1",
+        "mom-a-01:1"
+      ],
+      "cited": [
+        "spec:5"
+      ],
+      "text": "The road marking retroreflectivity threshold is 120 mcd per square metre per lux.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q11",
+      "question": "How often are stockpile moisture readings recorded per shift?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "spec:6",
+        "circ-06:1"
+      ],
+      "topFive": [
+        "spec:6",
+        "quality:1",
+        "spec:5",
+        "quality:2",
+        "scan:1"
+      ],
+      "cited": [
+        "spec:6",
+        "circ-06:1"
+      ],
+      "text": "Previously: Stockpile moisture readings must be recorded twice per shift.\nEffective 2025-08-01: Stockpile moisture readings must be recorded three times per shift.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q12",
+      "question": "What is the median opening width at the temporary diversion?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "spec:7"
+      ],
+      "topFive": [
+        "spec:7",
+        "mom-a-04:1",
+        "spec:5",
+        "mom-a-01:1",
+        "spec:3"
+      ],
+      "cited": [
+        "spec:7"
+      ],
+      "text": "The median opening width is 8 metres at the temporary diversion.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q13",
+      "question": "What is the field density test frequency for WMM?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "quality:1"
+      ],
+      "topFive": [
+        "quality:1",
+        "spec:1",
+        "spec:2",
+        "spec:4",
+        "spec:5"
+      ],
+      "cited": [
+        "quality:1"
+      ],
+      "text": "Layer | Field density test frequency | Acceptance sample\nWMM | Every 500 square metres | 4 readings",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q14",
+      "question": "and for DBM?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "quality:1"
+      ],
+      "topFive": [
+        "quality:1",
+        "spec:1",
+        "spec:4",
+        "spec:5",
+        "scan:1"
+      ],
+      "cited": [
+        "quality:1"
+      ],
+      "text": "Layer | Field density test frequency | Acceptance sample\nDBM | Every 350 square metres | 5 readings",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q15",
+      "question": "How many acceptance sample readings does BC require?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "quality:1"
+      ],
+      "topFive": [
+        "quality:1",
+        "spec:1",
+        "spec:6",
+        "quality:2",
+        "spec:4"
+      ],
+      "cited": [
+        "quality:1"
+      ],
+      "text": "Layer | Field density test frequency | Acceptance sample\nBC | Every 300 square metres | 6 readings",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q16",
+      "question": "How often must the weighbridge be calibrated?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "quality:2"
+      ],
+      "topFive": [
+        "quality:2",
+        "contract:1",
+        "spec:5",
+        "quality:1",
+        "scan:1"
+      ],
+      "cited": [
+        "quality:2"
+      ],
+      "text": "Calibrate the weighbridge every 30 calendar days.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q17",
+      "question": "What is the flood gauge inspection interval during monsoon alert?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "scan:1"
+      ],
+      "topFive": [
+        "scan:1",
+        "scan:2",
+        "mom-a-04:1",
+        "quality:1",
+        "quality:2"
+      ],
+      "cited": [
+        "scan:1"
+      ],
+      "text": "The flood gauge inspection interval is 16 hours during monsoon alert.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q18",
+      "question": "What is the emergency pump inspection tag?",
+      "role": "head",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "scan:2"
+      ],
+      "topFive": [
+        "scan:2",
+        "scan:1",
+        "mom-a-04:1",
+        "spec:7",
+        "contract:4"
+      ],
+      "cited": [
+        "scan:2"
+      ],
+      "text": "The emergency pump inspection tag is PUMP-EMBER-52.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q19",
+      "question": "What is the north access gate permit reference?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "mom-a-01:1"
+      ],
+      "topFive": [
+        "mom-a-01:1",
+        "spec:1",
+        "mom-a-04:1",
+        "scan:2",
+        "spec:5"
+      ],
+      "cited": [
+        "mom-a-01:1"
+      ],
+      "text": "Minutes | North access gate The north access gate permit reference is NORTH-LOTUS-84.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q20",
+      "question": "When does the quarry dispatch window start?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "mom-a-02:1"
+      ],
+      "topFive": [
+        "mom-a-02:1",
+        "mom-a-01:1",
+        "mom-a-04:1",
+        "mom-a-03:1",
+        "contract:1"
+      ],
+      "cited": [
+        "mom-a-02:1"
+      ],
+      "text": "Minutes | Quarry dispatch The quarry dispatch window starts at 06:40 IST on weekdays.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q21",
+      "question": "What colour is the utility trench marker at Junction 4?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "mom-a-03:1"
+      ],
+      "topFive": [
+        "mom-a-03:1",
+        "mom-a-04:1",
+        "mom-a-01:1",
+        "mom-a-02:1",
+        "spec:5"
+      ],
+      "cited": [
+        "mom-a-03:1"
+      ],
+      "text": "Minutes | Utility trench The utility trench marker colour is violet at Junction 4.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q22",
+      "question": "Where is the culvert inspection rendezvous point?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "mom-a-04:1"
+      ],
+      "topFive": [
+        "mom-a-04:1",
+        "scan:2",
+        "scan:1",
+        "mom-a-03:1",
+        "mom-a-01:1"
+      ],
+      "cited": [
+        "mom-a-04:1"
+      ],
+      "text": "Minutes | Culvert inspection The culvert inspection rendezvous location is Barricade A17.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q23",
+      "question": "What is the river crossing permit reference?",
+      "role": "b",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "mom-b-01:1"
+      ],
+      "topFive": [
+        "mom-b-01:1",
+        "scan:2",
+        "spec:1",
+        "contract:4",
+        "spec:7"
+      ],
+      "cited": [
+        "mom-b-01:1"
+      ],
+      "text": "Minutes | River crossing The river crossing permit reference is RIVER-ONYX-27.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q24",
+      "question": "What is the river crossing permit reference?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "abstained",
+      "expected": [],
+      "topFive": [
+        "mom-a-01:1",
+        "mom-a-04:1",
+        "scan:2",
+        "spec:1",
+        "contract:4"
+      ],
+      "cited": [],
+      "text": "I couldn’t find the answer in the documents available to you.",
+      "top5Hit": false,
+      "citationHit": false,
+      "allSourcesCited": false,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q25",
+      "question": "What is the north access gate permit reference?",
+      "role": "b",
+      "mode": "extractive-demo",
+      "status": "abstained",
+      "expected": [],
+      "topFive": [
+        "mom-b-01:1",
+        "spec:1",
+        "scan:2",
+        "spec:5",
+        "contract:4"
+      ],
+      "cited": [],
+      "text": "I couldn’t find the answer in the documents available to you.",
+      "top5Hit": false,
+      "citationHit": false,
+      "allSourcesCited": false,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q26",
+      "question": "What is the mobile crane operator's passport number?",
+      "role": "head",
+      "mode": "extractive-demo",
+      "status": "abstained",
+      "expected": [],
+      "topFive": [
+        "mom-a-01:1",
+        "mom-b-02:1",
+        "mom-a-02:1",
+        "scan:2",
+        "spec:4"
+      ],
+      "cited": [],
+      "text": "I couldn’t find the answer in the documents available to you.",
+      "top5Hit": false,
+      "citationHit": false,
+      "allSourcesCited": false,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q27",
+      "question": "What is the night haulage convoy limit?",
+      "role": "head",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "mom-b-02:1"
+      ],
+      "topFive": [
+        "mom-b-02:1",
+        "spec:2",
+        "contract:4",
+        "mom-a-04:1",
+        "mom-b-03:1"
+      ],
+      "cited": [
+        "mom-b-02:1"
+      ],
+      "text": "Minutes | Night haulage The night haulage convoy limit is 12 vehicles.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q28",
+      "question": "At what chainage is the hot mix trial?",
+      "role": "b",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "mom-b-03:1"
+      ],
+      "topFive": [
+        "mom-b-03:1",
+        "quality:2",
+        "quality:1",
+        "mom-b-01:1",
+        "spec:6"
+      ],
+      "cited": [
+        "mom-b-03:1"
+      ],
+      "text": "Minutes | Hot mix trial The hot mix trial chainage is 18+450.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q29",
+      "question": "Which radio channel does the borrow-pit fencing crew use?",
+      "role": "b",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "mom-b-04:1"
+      ],
+      "topFive": [
+        "mom-b-04:1",
+        "spec:3",
+        "mom-b-03:1",
+        "mom-b-01:1",
+        "scan:2"
+      ],
+      "cited": [
+        "mom-b-04:1"
+      ],
+      "text": "Minutes | Borrow-pit fencing The borrow-pit fencing crew uses radio channel 9.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    },
+    {
+      "id": "Q30",
+      "question": "What is the corrected median opening width at the temporary diversion?",
+      "role": "a",
+      "mode": "extractive-demo",
+      "status": "answered",
+      "expected": [
+        "spec:7"
+      ],
+      "topFive": [
+        "spec:7",
+        "spec:5",
+        "mom-a-04:1",
+        "spec:1",
+        "mom-a-01:1"
+      ],
+      "cited": [
+        "spec:7"
+      ],
+      "text": "The median opening width is 11 metres at the temporary diversion.",
+      "top5Hit": true,
+      "citationHit": true,
+      "allSourcesCited": true,
+      "factsMatch": true,
+      "abstentionCorrect": true,
+      "leakage": [],
+      "streamedClaims": 1
+    }
+  ]
+}

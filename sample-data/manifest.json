@@ -1,0 +1,269 @@
+{
+  "corpus": "meridian-fixture-v1",
+  "documents": [
+    {
+      "key": "contract",
+      "file": "contract.pdf",
+      "title": "Contract Conditions",
+      "type": "contract",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "all"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 4
+    },
+    {
+      "key": "spec",
+      "file": "spec.pdf",
+      "title": "Technical Specification",
+      "type": "specification",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "all"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 7
+    },
+    {
+      "key": "quality",
+      "file": "quality.pdf",
+      "title": "Quality Manual",
+      "type": "quality",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "all"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 2
+    },
+    {
+      "key": "circ-01",
+      "file": "circ-01.pdf",
+      "title": "Circular 01",
+      "type": "circular",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-03-01",
+      "scope": [
+        "all"
+      ],
+      "targetKey": "spec",
+      "amendmentClauseIds": [
+        "4.12.3"
+      ],
+      "pageCount": 1
+    },
+    {
+      "key": "circ-02",
+      "file": "circ-02.pdf",
+      "title": "Circular 02",
+      "type": "circular",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-07-01",
+      "scope": [
+        "all"
+      ],
+      "targetKey": "circ-01",
+      "amendmentClauseIds": [
+        "4.12.3"
+      ],
+      "pageCount": 1
+    },
+    {
+      "key": "circ-03",
+      "file": "circ-03.pdf",
+      "title": "Circular 03",
+      "type": "circular",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2099-01-01",
+      "scope": [
+        "all"
+      ],
+      "targetKey": "spec",
+      "amendmentClauseIds": [
+        "4.12.3"
+      ],
+      "pageCount": 1
+    },
+    {
+      "key": "circ-04",
+      "file": "circ-04.pdf",
+      "title": "Circular 04",
+      "type": "circular",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-05-01",
+      "scope": [
+        "all"
+      ],
+      "targetKey": "spec",
+      "amendmentClauseIds": [
+        "5.2.1"
+      ],
+      "pageCount": 1
+    },
+    {
+      "key": "circ-05",
+      "file": "circ-05.pdf",
+      "title": "Circular 05",
+      "type": "circular",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-06-01",
+      "scope": [
+        "all"
+      ],
+      "targetKey": "contract",
+      "amendmentClauseIds": [
+        "16.1"
+      ],
+      "pageCount": 1
+    },
+    {
+      "key": "circ-06",
+      "file": "circ-06.pdf",
+      "title": "Circular 06",
+      "type": "circular",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-08-01",
+      "scope": [
+        "all"
+      ],
+      "targetKey": "spec",
+      "amendmentClauseIds": [
+        "9.4.1"
+      ],
+      "pageCount": 1
+    },
+    {
+      "key": "mom-a-01",
+      "file": "mom-a-01.pdf",
+      "title": "Minutes | North access gate",
+      "type": "minutes",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "PKG-A"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 1
+    },
+    {
+      "key": "mom-a-02",
+      "file": "mom-a-02.pdf",
+      "title": "Minutes | Quarry dispatch",
+      "type": "minutes",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "PKG-A"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 1
+    },
+    {
+      "key": "mom-a-03",
+      "file": "mom-a-03.pdf",
+      "title": "Minutes | Utility trench",
+      "type": "minutes",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "PKG-A"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 1
+    },
+    {
+      "key": "mom-a-04",
+      "file": "mom-a-04.pdf",
+      "title": "Minutes | Culvert inspection",
+      "type": "minutes",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "PKG-A"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 1
+    },
+    {
+      "key": "mom-b-01",
+      "file": "mom-b-01.pdf",
+      "title": "Minutes | River crossing",
+      "type": "minutes",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "PKG-B"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 1
+    },
+    {
+      "key": "mom-b-02",
+      "file": "mom-b-02.pdf",
+      "title": "Minutes | Night haulage",
+      "type": "minutes",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "PKG-B"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 1
+    },
+    {
+      "key": "mom-b-03",
+      "file": "mom-b-03.pdf",
+      "title": "Minutes | Hot mix trial",
+      "type": "minutes",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "PKG-B"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 1
+    },
+    {
+      "key": "mom-b-04",
+      "file": "mom-b-04.pdf",
+      "title": "Minutes | Borrow-pit fencing",
+      "type": "minutes",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "PKG-B"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 1
+    },
+    {
+      "key": "scan",
+      "file": "scan.pdf",
+      "title": "Scanned Field Register",
+      "type": "scanned",
+      "issueDate": "2025-01-10",
+      "effectiveDate": "2025-01-10",
+      "scope": [
+        "all"
+      ],
+      "targetKey": null,
+      "amendmentClauseIds": [],
+      "pageCount": 2
+    }
+  ]
+}

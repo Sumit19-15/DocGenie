@@ -1,0 +1,6 @@
+PyMuPDF==1.26.6
+pymongo==4.11.2
+qdrant-client==1.13.3
+sentence-transformers==3.4.1
+transformers==4.48.3
+pytest==8.3.5

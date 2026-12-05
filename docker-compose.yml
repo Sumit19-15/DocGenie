@@ -1,0 +1,88 @@
+services:
+  mongo:
+    image: mongo:7.0.16
+    command: ["mongod", "--bind_ip_all", "--nounixsocket", "--wiredTigerCacheSizeGB", "0.35"]
+    restart: unless-stopped
+    volumes:
+      - mongodb:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "quit(db.adminCommand('ping').ok ? 0 : 1)"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    networks: [data]
+
+  qdrant:
+    image: qdrant/qdrant:v1.13.6
+    restart: unless-stopped
+    environment:
+      QDRANT__TELEMETRY_DISABLED: "true"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      test: ["CMD", "bash", "-ec", "exec 3<>/dev/tcp/127.0.0.1/6333; printf 'GET /readyz HTTP/1.0\r\n\r\n' >&3; read -r status <&3; [[ $$status == *'200 OK'* ]]"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    networks: [data]
+
+  api:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${DOCGENIE_PORT:-5080}:5000"
+    environment:
+      MONGODB_URI: ${MONGODB_URI:-mongodb://mongo:27017/docgenie}
+      QDRANT_URL: ${QDRANT_URL:-http://qdrant:6333}
+      QDRANT_COLLECTION: ${QDRANT_COLLECTION:-docgenie_chunks}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-sentence-transformers/all-MiniLM-L6-v2}
+      EMBEDDING_REVISION: ${EMBEDDING_REVISION:-1110a243fdf4706b3f48f1d95db1a4f5529b4d41}
+      PDF_STORAGE_DIR: /data/pdfs
+      JWT_SECRET: ${JWT_SECRET:?Run Start-DocGenie.cmd or configure JWT_SECRET in .env}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.5-flash-lite}
+      DOCGENIE_DEMO: ${DOCGENIE_DEMO:-true}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      SECURE_COOKIE: ${SECURE_COOKIE:-false}
+    depends_on:
+      mongo: {condition: service_healthy}
+      qdrant: {condition: service_healthy}
+    volumes:
+      - pdfs:/data/pdfs
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:5000/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 10s
+      retries: 30
+    networks: [data, outbound]
+
+  worker:
+    build:
+      context: .
+      dockerfile: rag/Dockerfile
+    restart: unless-stopped
+    environment:
+      MONGODB_URI: ${MONGODB_URI:-mongodb://mongo:27017/docgenie}
+      QDRANT_URL: ${QDRANT_URL:-http://qdrant:6333}
+      QDRANT_COLLECTION: ${QDRANT_COLLECTION:-docgenie_chunks}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-sentence-transformers/all-MiniLM-L6-v2}
+      EMBEDDING_REVISION: ${EMBEDDING_REVISION:-1110a243fdf4706b3f48f1d95db1a4f5529b4d41}
+      PDF_STORAGE_DIR: /data/pdfs
+      HF_HUB_DISABLE_XET: "1"
+    depends_on:
+      mongo: {condition: service_healthy}
+      qdrant: {condition: service_healthy}
+    volumes:
+      - pdfs:/data/pdfs:ro
+      - model_cache:/models
+    networks: [data, outbound]
+volumes:
+  mongodb:
+  qdrant_data:
+  pdfs:
+  model_cache:
+networks:
+  data:
+    internal: true
+  outbound:

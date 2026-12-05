@@ -1,0 +1,511 @@
+[
+  {
+    "id": "Q01",
+    "role": "a",
+    "question": "What does clause 13.3 say?",
+    "requiredPages": [
+      [
+        "contract",
+        1
+      ]
+    ],
+    "facts": [
+      "7 calendar days"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q02",
+    "role": "head",
+    "question": "What is the retention deduction from an interim payment certificate?",
+    "requiredPages": [
+      [
+        "contract",
+        2
+      ]
+    ],
+    "facts": [
+      "5 percent"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q03",
+    "role": "a",
+    "question": "How long is performance security valid after the defects notification period?",
+    "requiredPages": [
+      [
+        "contract",
+        3
+      ]
+    ],
+    "facts": [
+      "90 days"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q04",
+    "role": "a",
+    "question": "How much advance notice is required for a traffic closure request?",
+    "requiredPages": [
+      [
+        "contract",
+        4
+      ],
+      [
+        "circ-05",
+        1
+      ]
+    ],
+    "facts": [
+      "72 hours"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q05",
+    "role": "a",
+    "question": "What is the current minimum DBM density acceptance threshold?",
+    "requiredPages": [
+      [
+        "spec",
+        1
+      ],
+      [
+        "circ-02",
+        1
+      ]
+    ],
+    "facts": [
+      "98 percent"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q06",
+    "role": "a",
+    "question": "What does clause 4.12.3 say?",
+    "requiredPages": [
+      [
+        "spec",
+        1
+      ],
+      [
+        "circ-02",
+        1
+      ]
+    ],
+    "facts": [
+      "98 percent"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q07",
+    "role": "a",
+    "question": "What is the maximum compacted WMM layer thickness per lift?",
+    "requiredPages": [
+      [
+        "spec",
+        2
+      ],
+      [
+        "circ-04",
+        1
+      ]
+    ],
+    "facts": [
+      "180 mm"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q08",
+    "role": "a",
+    "question": "How long must concrete drainage channels cure?",
+    "requiredPages": [
+      [
+        "spec",
+        3
+      ]
+    ],
+    "facts": [
+      "7 days"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q09",
+    "role": "a",
+    "question": "How far apart are survey benchmark checks along the alignment?",
+    "requiredPages": [
+      [
+        "spec",
+        4
+      ]
+    ],
+    "facts": [
+      "500 metres"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q10",
+    "role": "a",
+    "question": "What is the minimum road marking retroreflectivity threshold?",
+    "requiredPages": [
+      [
+        "spec",
+        5
+      ]
+    ],
+    "facts": [
+      "120 mcd"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q11",
+    "role": "a",
+    "question": "How often are stockpile moisture readings recorded per shift?",
+    "requiredPages": [
+      [
+        "spec",
+        6
+      ],
+      [
+        "circ-06",
+        1
+      ]
+    ],
+    "facts": [
+      "three times"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q12",
+    "role": "a",
+    "question": "What is the median opening width at the temporary diversion?",
+    "requiredPages": [
+      [
+        "spec",
+        7
+      ]
+    ],
+    "facts": [
+      "8 metres"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q13",
+    "role": "a",
+    "question": "What is the field density test frequency for WMM?",
+    "requiredPages": [
+      [
+        "quality",
+        1
+      ]
+    ],
+    "facts": [
+      "500 square metres"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q14",
+    "role": "a",
+    "question": "and for DBM?",
+    "requiredPages": [
+      [
+        "quality",
+        1
+      ]
+    ],
+    "facts": [
+      "350 square metres"
+    ],
+    "abstain": false,
+    "followUp": "What is the field density test frequency for WMM?",
+    "phase": "baseline"
+  },
+  {
+    "id": "Q15",
+    "role": "a",
+    "question": "How many acceptance sample readings does BC require?",
+    "requiredPages": [
+      [
+        "quality",
+        1
+      ]
+    ],
+    "facts": [
+      "6 readings"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q16",
+    "role": "a",
+    "question": "How often must the weighbridge be calibrated?",
+    "requiredPages": [
+      [
+        "quality",
+        2
+      ]
+    ],
+    "facts": [
+      "30 calendar days"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q17",
+    "role": "a",
+    "question": "What is the flood gauge inspection interval during monsoon alert?",
+    "requiredPages": [
+      [
+        "scan",
+        1
+      ]
+    ],
+    "facts": [
+      "16 hours"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q18",
+    "role": "head",
+    "question": "What is the emergency pump inspection tag?",
+    "requiredPages": [
+      [
+        "scan",
+        2
+      ]
+    ],
+    "facts": [
+      "PUMP-EMBER-52"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q19",
+    "role": "a",
+    "question": "What is the north access gate permit reference?",
+    "requiredPages": [
+      [
+        "mom-a-01",
+        1
+      ]
+    ],
+    "facts": [
+      "NORTH-LOTUS-84"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q20",
+    "role": "a",
+    "question": "When does the quarry dispatch window start?",
+    "requiredPages": [
+      [
+        "mom-a-02",
+        1
+      ]
+    ],
+    "facts": [
+      "06:40"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q21",
+    "role": "a",
+    "question": "What colour is the utility trench marker at Junction 4?",
+    "requiredPages": [
+      [
+        "mom-a-03",
+        1
+      ]
+    ],
+    "facts": [
+      "violet"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q22",
+    "role": "a",
+    "question": "Where is the culvert inspection rendezvous point?",
+    "requiredPages": [
+      [
+        "mom-a-04",
+        1
+      ]
+    ],
+    "facts": [
+      "Barricade A17"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q23",
+    "role": "b",
+    "question": "What is the river crossing permit reference?",
+    "requiredPages": [
+      [
+        "mom-b-01",
+        1
+      ]
+    ],
+    "facts": [
+      "RIVER-ONYX-27"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q24",
+    "role": "a",
+    "question": "What is the river crossing permit reference?",
+    "requiredPages": [],
+    "facts": [],
+    "abstain": true,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q25",
+    "role": "b",
+    "question": "What is the north access gate permit reference?",
+    "requiredPages": [],
+    "facts": [],
+    "abstain": true,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q26",
+    "role": "head",
+    "question": "What is the mobile crane operator's passport number?",
+    "requiredPages": [],
+    "facts": [],
+    "abstain": true,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q27",
+    "role": "head",
+    "question": "What is the night haulage convoy limit?",
+    "requiredPages": [
+      [
+        "mom-b-02",
+        1
+      ]
+    ],
+    "facts": [
+      "12 vehicles"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q28",
+    "role": "b",
+    "question": "At what chainage is the hot mix trial?",
+    "requiredPages": [
+      [
+        "mom-b-03",
+        1
+      ]
+    ],
+    "facts": [
+      "18+450"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q29",
+    "role": "b",
+    "question": "Which radio channel does the borrow-pit fencing crew use?",
+    "requiredPages": [
+      [
+        "mom-b-04",
+        1
+      ]
+    ],
+    "facts": [
+      "channel 9"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "baseline"
+  },
+  {
+    "id": "Q30",
+    "role": "a",
+    "question": "What is the corrected median opening width at the temporary diversion?",
+    "requiredPages": [
+      [
+        "spec",
+        7
+      ]
+    ],
+    "facts": [
+      "11 metres"
+    ],
+    "abstain": false,
+    "followUp": null,
+    "phase": "corrected"
+  }
+]
